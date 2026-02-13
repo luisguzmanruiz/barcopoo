@@ -1,0 +1,10 @@
+models\Caja.class
+com\mycompany\barcoprocessing\BarcoProcessing.class
+models\Barco.class
+models\InterfaceFiguras.class
+models\Borde.class
+models\Elipse.class
+main\NuevoPoo.class
+models\Figura.class
+models\Dimension.class
+models\Posicion.class
